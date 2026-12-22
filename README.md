@@ -1,4 +1,4 @@
-# MOJITO (**ECCV 2026**)
+# MOJITO
 
 [![arXiv](https://img.shields.io/badge/arXiv-2607.23511-b31b1b.svg)](https://arxiv.org/abs/2607.23511)
 [![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Checkpoints-yellow)](https://huggingface.co/mumucc1/MOJITO)
